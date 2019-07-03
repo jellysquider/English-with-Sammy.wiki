@@ -1,6 +1,6 @@
 # Goals:
-* 1. Implement two exercises: one where users match pairs of pictures and text and another one where users match the correct picture with the presented word. Set up the infrastructure and brush up on skills we need to work with our technologies.
-* 1. Set up the infrastructure and brush up on skills we need to work with our technologies.
+* Implement two exercises: one where users match pairs of pictures and text and another one where users match the correct picture with the presented word. Set up the infrastructure and brush up on skills we need to work with our technologies.
+* Set up the infrastructure and brush up on skills we need to work with our technologies.
 
 # User Stories:
 As a user, I want to choose an exercise of Matching Pairs type that is more engaging and fun to interact with than a textbook so that I can learn new English words
